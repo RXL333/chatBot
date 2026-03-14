@@ -177,9 +177,9 @@ chatbot/
 
 ## 📧 联系方式
 
-- 作者：Your Name
-- 邮箱：your.email@example.com
-- GitHub：[your-github-username](https://github.com/your-username)
+- 作者：RXL333
+- 邮箱：2654799110@qq.com
+- GitHub：[RXL333](https://github.com/RXL333)
 
 ## 🙏 致谢
 
